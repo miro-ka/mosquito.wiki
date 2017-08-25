@@ -11,6 +11,12 @@ db.ticker.createIndex({ date: 1, exchange: 1, pair:1 })
 
 ## References
 
-### ai
+### Strategies
+* [Heikin Ashi Trading Strategy](http://www.humbletraders.com/wp-content/uploads/2016/11/heikin-ashi-trading-strategy.pdf)
+* [9 profitable intra-day forex trading strategies](http://www.humbletraders.com/day-trading-strategies/)
+* [RSI](http://www.humbletraders.com/rsi-indicator-trading-strategy/)
+
+
+### AI
 
 * [Deep Learning the Stock Market by Tal Perry](https://medium.com/@TalPerry/deep-learning-the-stock-market-df853d139e02)
