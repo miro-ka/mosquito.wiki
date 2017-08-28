@@ -2,9 +2,9 @@
 Implementation details for using AI in mosquito.
 
 The implementation should handle (at least try to handle as much as possible) following challenges:
- * Distributed computing. Candidates below:
-  * [Elephas - distributed computing for Keras with Spark](https://github.com/maxpumperla/elephas)
-  * [Spark-sklearn](https://github.com/databricks/spark-sklearn)
+ * Distributed computing - candidates:
+   * [Elephas - distributed computing for Keras with Spark](https://github.com/maxpumperla/elephas)
+   * [Spark-sklearn](https://github.com/databricks/spark-sklearn)
  * Packed and ready for Genetic Algorithm handling
  * Dynamic - easily add/remove new Features
  * Easy to share model (for example by using QrCode)
