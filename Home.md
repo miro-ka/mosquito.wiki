@@ -6,6 +6,13 @@ Welcome to the mosquito wiki!
 A: Try to create following index in your mongodb (mosquito)
 
 ```
+# 1) Login to mongo
+mongodb
+
+# 2) Select mosquito collection
+use mosquito
+
+# 3) Create index
 db.ticker.createIndex({ date: 1, exchange: 1, pair:1 })
 ```
 
