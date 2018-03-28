@@ -7,13 +7,15 @@ A: Try to create following index in your mongodb (mosquito)
 
 ```
 # 1) Login to mongo
-mongodb
+mongo
 
 # 2) Select mosquito collection
 use mosquito
 
-# 3) Create index
+# 3) Create indexes for ticker and trades tables
 db.ticker.createIndex({ date: 1, exchange: 1, pair:1 })
+db.trades.createIndex({ date: 1, exchange: 1, pair:1 })
+
 ```
 
 ## References
